@@ -9,3 +9,4 @@ __pycache__/
 *.local.yml
 outputs/*
 !outputs/.gitkeep
+/tmp/

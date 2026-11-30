@@ -1,0 +1,4 @@
+-r requirements.txt
+gepa==0.0.27
+matplotlib
+scipy
